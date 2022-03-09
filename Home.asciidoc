@@ -1,0 +1,3 @@
+VS-ECG is open source ECG software development kit.
+It helps you to create a laptop ECG application.
+Please to to https://vs-ecg.vsigntek.com for more information.
